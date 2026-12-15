@@ -60,3 +60,18 @@ Thumbs.db
 !/backend/storage/framework/views/.gitignore
 !/backend/storage/app/private/.gitignore
 !/backend/storage/app/public/.gitignore
+
+# Keep GitHub focused on application source and essential review/setup material.
+/deploy/
+/FRONTEND_REQUIREMENTS.md
+/PROJECT_OVERVIEW.md
+/docs/*
+!/docs/CARA_MENJALANKAN_LOKAL.md
+!/docs/ERD.md
+!/docs/database/
+/docs/database/*
+!/docs/database/konten-belajar.json
+!/docs/postman/
+/docs/postman/*
+!/docs/postman/Kekoding.postman_collection.json
+!/docs/postman/Kekoding Local.postman_environment.json

@@ -17,9 +17,7 @@ Proyek mata kuliah **Pemrograman Web**.
 | Frontend React | [frontend/src](frontend/src) |
 | Database dan relasi | [ERD](docs/ERD.md), [migration](backend/database/migrations) |
 | Pengujian API | [Postman](docs/postman) |
-| Materi dan kuis HTML | [Kurikulum](docs/HTML_ELEMENTS_CURRICULUM.md), [snapshot](docs/database/konten-belajar.json) |
-| Integrasi dan batas AI | [Dokumentasi modul](docs/INTEGRASI_MODUL_2026-12-13.md) |
-| Pemasangan dan verifikasi produksi | [Catatan hosting](docs/HOSTING_UPDATE_2026-12-13.md) |
+| Materi dan kuis HTML untuk instalasi lokal | [Snapshot konten](docs/database/konten-belajar.json) |
 
 ## Fitur
 
@@ -137,9 +135,9 @@ respons tiruan.
 
 Verifikasi lokal pada 13 Desember 2026 mencatat **199 tes dan 3.447 asersi**
 lulus, build frontend berhasil, serta pemeriksaan browser melalui 138
-permintaan API. Hasil dan batas pemeriksaan produksi tersedia di
-[catatan hosting](docs/HOSTING_UPDATE_2026-12-13.md). Angka tersebut adalah
-hasil pada tanggal itu, bukan hasil GitHub Actions otomatis.
+permintaan API. Angka tersebut adalah hasil pada tanggal itu, bukan hasil
+GitHub Actions otomatis. Login dan respons AI langsung belum diuji ulang
+di produksi pada pemeriksaan tersebut.
 
 ## Struktur direktori
 
@@ -155,7 +153,6 @@ frontend/public/        Ikon, font, dan aset publik
 frontend/src/           Komponen, halaman, state, dan stylesheet
 docs/database/          Snapshot konten tanpa akun/progres
 docs/postman/           Koleksi dan contoh environment Postman
-deploy/                 Template dan alat pemasangan hosting
 ```
 
 ## Tentang salinan public
