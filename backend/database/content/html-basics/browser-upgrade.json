@@ -1,0 +1,17 @@
+{
+  "course_description_sha256": "b42abd9466d13422e4bfb5f70fddd14bcaf0044bd292b58d08cd9440cf4ae1ca",
+  "lessons": {
+    "bangun-halaman-profil": "6e94cc15af71f7faf26868e3ccc13142f8a8e0c599ea8209c243cfad7be71905",
+    "evaluasi-dan-langkah-lanjut": "39bbca531a46c6d57419883b9a61656282929ed6e6a23230cc934bc61be5a451",
+    "formulir-dan-label": "08ac4dec1afd1d6bb3fb372e888ed3ed70e73f2acae7558e4dd47eec2a29b999",
+    "gambar-dan-alt": "c1490d80ec8b14500536bb37dbf3bd44e9354077df3c4a34ceb63bfa5f9713b1",
+    "judul-paragraf-daftar": "3274d0b870ff38deb9366bd3fc3889d014351f536849b9ec025d711dd9d3c10b",
+    "periksa-perbaiki-html": "bcd18989a02237b9ef2feec78f1a08a84bcce446f8a64e81fbf4c0a5a551a0f4",
+    "siapkan-folder-proyek": "7003987eebbdc03fe1188261f04ef9076168ece7f72cbff344f70f2d71e68971",
+    "struktur-dokumen": "45444bd3550fb99d0a05ec7f306b78934d0566003cea72abd61f0830256ced37",
+    "struktur-semantik": "f6a2e8f22666ee04f8c7d07c93dfdd86ef9b132dffd0f2328be78eaff7237ccf",
+    "tabel-data": "cfaa3ddbc36ea368e0ed1091fff994215326fe09c68b52474a63497c77101d36",
+    "tautan-dan-navigasi": "265d526ed771151a1e9fa7f5290f05ed7a8ecc1d2c1390ef32634982519ef736",
+    "web-dan-html": "757b1a058ef7af62d725466f6c6f54be1afaaabc230dd660a1292144d4456d43"
+  }
+}

@@ -1,0 +1,39 @@
+.guided-lesson { font: 400 1.12rem/1.6 var(--learn-font); }
+.guided-lesson h2 { margin: .5rem 0 .75rem; font: 400 1.65rem/1.25 var(--learn-font); }
+.guided-explanation { margin: 0 0 1rem; white-space: pre-line; }
+.guided-example { margin: .9rem 0 1.3rem; padding: 1rem .85rem; border: 1.5px solid var(--learn-line); border-radius: 3px; background: #17232b; color: #f5dda5; box-shadow: 2px 2px 0 var(--home-shadow); overflow: auto; font: .8rem/1.8 ui-monospace,Consolas,monospace; }
+.guided-question { padding: 0; border: 0; margin: 1rem 0; min-width: 0; }
+.guided-question legend { margin-bottom: .8rem; font-size: 1.2rem; }
+.guided-question label { display: flex; align-items: baseline; gap: .6rem; padding: .7rem; border: 1px solid var(--learn-line); border-radius: 4px; margin-bottom: .6rem; cursor: pointer; }
+.guided-question label[data-selected=true] { background: var(--home-blue); border-width: 1.5px; box-shadow: 2px 2px 0 var(--home-shadow); }
+.guided-question input { flex: 0 0 auto; accent-color: #b52e2b; min-height: 0; width: auto; }
+.guided-instructions { padding-left: 1.35rem; }
+.guided-instructions li { margin: .65rem 0; padding-left: .2rem; }
+.guided-action,.guided-editor-link,.guided-hint-toggle { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.6rem; padding: .5rem .75rem; border: 1.5px solid var(--learn-line); border-radius: 4px; background: var(--home-yellow); color: var(--learn-ink); font: 400 1.05rem/1.3 var(--learn-font); box-shadow: 2px 2px 0 var(--home-shadow); transition: translate .14s,box-shadow .14s; }
+.guided-action:not(:disabled):hover,.guided-editor-link:hover { translate: -1px -1px; box-shadow: 3px 3px 0 var(--home-shadow); }
+.guided-action:disabled { opacity: .6; cursor: not-allowed; }
+.guided-controls { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem; margin: 1.2rem 0 .75rem; }
+.guided-editor-link { background: var(--home-blue); }
+.guided-hint-toggle { padding: .4rem 0; background: transparent; box-shadow: none; border-color: transparent; font-size: .95rem; }
+.guided-hint { padding: .8rem; border-left: 3px solid var(--learn-line); background: var(--home-yellow); font-size: 1rem; }
+.guided-feedback { padding: 1rem; border: 1.5px solid var(--learn-line); border-radius: 4px; margin: 1rem 0; background: var(--home-pink); }
+.guided-feedback.is-success { background: var(--home-blue); }
+.guided-feedback strong { display: block; font: 400 1.4rem/1.2 var(--learn-font); }
+.guided-feedback p { margin: .5rem 0 0; }
+.guided-feedback ul { list-style: none; padding: 0; margin: .75rem 0 0; }
+.guided-feedback li { display: flex; align-items: baseline; gap: .5rem; margin-top: .4rem; font-size: 1rem; }
+.guided-feedback li[data-passed=true] > span:first-child { color: #247458; }
+.guided-continue { width: 100%; margin: .75rem 0; }
+.guided-finish,.guided-notice { padding: 1rem; border: 1.5px dashed var(--learn-line); background: var(--home-yellow); margin: 1rem 0; }
+.guided-finish strong { font-size: 1.35rem; font-weight: 400; }
+.guided-finish p,.guided-notice p { margin: .5rem 0; }
+.guided-error { padding: .8rem; background: var(--home-pink); border: 1px solid var(--learn-line); }
+.guided-error p { margin: 0 0 .5rem; }
+.guided-reference { margin-top: 1.5rem; border-top: 1.5px dashed var(--learn-line); padding-top: 1rem; }
+.guided-reference > summary { cursor: pointer; font: 400 1.1rem/1.4 var(--learn-font); padding: .5rem 0; }
+.guided-reference[open] > summary { margin-bottom: 1rem; }
+.learning-material-scroll:has(.guided-lesson) .reader-heading { padding-bottom: .85rem; margin-bottom: 1rem; }
+.learning-material-scroll:has(.guided-lesson) .reader-heading h1 { font-size: 1.7rem; }
+.learning-workbench .reader-toc .reader-locked { display: flex; align-items: center; gap: .55rem; padding: .7rem 1rem; font-size: 1.1rem; color: var(--learn-muted); }
+.learning-workbench .reader-next[aria-disabled=true] { opacity: .55; cursor: not-allowed; box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .guided-lesson * { transition: none !important; } }

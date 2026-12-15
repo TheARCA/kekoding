@@ -1,0 +1,13 @@
+.lesson-hint { margin: 1rem 0; border-block: 1px solid var(--home-dot); background: color-mix(in srgb,var(--home-yellow) 25%,var(--home-paper)); font: 400 1.1rem/1.65 var(--home-display); color: var(--home-ink); }
+.lesson-hint > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.8rem; padding: .65rem 1rem; background: var(--home-yellow); cursor: pointer; list-style: none; }
+.lesson-hint > summary::-webkit-details-marker { display: none; }
+.lesson-hint > summary > svg { flex: 0 0 auto; font-size: .75rem; }
+.lesson-hint[open] > summary { border-bottom: 1px solid var(--home-dot); }
+.lesson-hint[open] > summary > svg { rotate: 180deg; }
+.lesson-hint-body { padding: 1rem; }
+.lesson-hint-body > p { margin: 0; white-space: pre-line; }
+.guided-lesson > .lesson-hint { margin-inline: calc(-1 * var(--material-inset)); }
+.guided-lesson > .lesson-hint > summary { padding-inline: var(--material-inset); }
+.guided-lesson > .lesson-hint > .lesson-hint-body { padding-inline: var(--material-inset); }
+@media (min-width:1100px) { .guided-controls:has(> .guided-editor-link:only-child) { display: none; } }
+@media (prefers-reduced-motion:no-preference) { .lesson-hint > summary > svg { transition: rotate .15s ease; } }

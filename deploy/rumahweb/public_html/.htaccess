@@ -1,0 +1,50 @@
+# React + Laravel, both at https://kekoding.my.id.
+# Keep cPanel's generated PHP handler block when merging this file.
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{HTTP_HOST} !^kekoding\.my\.id$ [NC,OR]
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://kekoding.my.id%{REQUEST_URI} [R=301,L]
+    RewriteRule ^index\.html$ / [R=301,L]
+
+    # Pass Sanctum Bearer tokens to PHP.
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Block private/project files even if uploaded here by mistake.
+    # Leave .well-known available for certificate validation.
+    RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L]
+    RewriteRule ^(?:kekoding|private-data|backend|vendor|node_modules|storage|bootstrap|config|database|routes|tests|transfer|deploy)(?:/|$) - [F,L,NC]
+    RewriteRule (?:^|/)(?:artisan|composer\.(?:json|lock|phar)|package(?:-lock)?\.json|phpunit\.xml)$ - [F,L,NC]
+    RewriteRule \.(?:sql|sqlite|log|zip|bak)$ - [F,L,NC]
+
+    # API and XML sitemap must reach Laravel before the SPA fallback.
+    RewriteRule ^api(?:/|$) index.php [L]
+    RewriteRule ^sanctum/csrf-cookie$ index.php [L]
+    RewriteRule ^sitemap(?:-[0-9]+)?\.xml$ index.php [L]
+
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Missing static resources are 404s, not the React HTML shell.
+    RewriteRule ^(?:assets|fonts|\.well-known)(?:/|$) - [R=404,L]
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    <FilesMatch "\.(?:js|css|ttf)$">
+        Header set Cache-Control "public, max-age=604800"
+    </FilesMatch>
+    # Vite filenames change whenever their contents change. Plain filenames
+    # (including Papernotes.ttf) keep the shorter lifetime above.
+    <FilesMatch "-[A-Za-z0-9_-]{8,}\.(?:js|css)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+</IfModule>

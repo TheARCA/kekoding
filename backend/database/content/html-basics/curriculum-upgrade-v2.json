@@ -1,0 +1,98 @@
+{
+    "version": 1,
+    "course": {
+        "title": "Dasar HTML: Bangun Halaman Web Pertamamu",
+        "slug": "belajar-html-dari-nol",
+        "description": "Pelajari HTML dari dokumen pertama sampai halaman profil yang utuh. Susun teks, tautan, gambar, tabel, dan formulir dengan struktur yang jelas serta mudah digunakan.\\n\\nKelas ini berisi penjelasan, contoh kode, latihan mandiri, dan proyek akhir. Kerjakan latihan langsung di editor web Kekoding dan simpan hasilnya ke akunmu; pengetahuan pemrograman sebelumnya tidak diperlukan.",
+        "seo_title": "Belajar HTML dari Nol | Kekoding",
+        "seo_description": "Belajar HTML lewat 4 bab dan 12 lesson: struktur dokumen, konten, aksesibilitas dasar, formulir, dan proyek halaman profil.",
+        "chapters": [
+            {
+                "title": "Mulai dari dokumen HTML",
+                "slug": "mulai-dari-dokumen-html",
+                "lessons": [
+                    {
+                        "title": "Web, browser, dan peran HTML",
+                        "slug": "web-dan-html"
+                    },
+                    {
+                        "title": "Siapkan folder dan file pertamamu",
+                        "slug": "siapkan-folder-proyek"
+                    },
+                    {
+                        "title": "Struktur dokumen dan Hello World!",
+                        "slug": "struktur-dokumen"
+                    }
+                ]
+            },
+            {
+                "title": "Menyusun konten halaman",
+                "slug": "menyusun-konten",
+                "lessons": [
+                    {
+                        "title": "Judul, paragraf, dan daftar",
+                        "slug": "judul-paragraf-daftar"
+                    },
+                    {
+                        "title": "Tautan dan navigasi",
+                        "slug": "tautan-dan-navigasi"
+                    },
+                    {
+                        "title": "Gambar dan teks alternatif",
+                        "slug": "gambar-dan-alt"
+                    }
+                ]
+            },
+            {
+                "title": "Halaman yang mudah digunakan",
+                "slug": "halaman-yang-mudah-digunakan",
+                "lessons": [
+                    {
+                        "title": "Struktur semantik halaman",
+                        "slug": "struktur-semantik"
+                    },
+                    {
+                        "title": "Tabel untuk data",
+                        "slug": "tabel-data"
+                    },
+                    {
+                        "title": "Formulir dan label",
+                        "slug": "formulir-dan-label"
+                    }
+                ]
+            },
+            {
+                "title": "Proyek halaman profil",
+                "slug": "proyek-halaman-profil",
+                "lessons": [
+                    {
+                        "title": "Bangun halaman profilmu",
+                        "slug": "bangun-halaman-profil"
+                    },
+                    {
+                        "title": "Periksa dan perbaiki HTML",
+                        "slug": "periksa-perbaiki-html"
+                    },
+                    {
+                        "title": "Evaluasi proyek dan langkah berikutnya",
+                        "slug": "evaluasi-dan-langkah-lanjut"
+                    }
+                ]
+            }
+        ]
+    },
+    "lessons": {
+        "web-dan-html": "2ce9649110797bf185f1cf314083092ab83c8c33acffc925f080a1c55d4b9290",
+        "siapkan-folder-proyek": "7605c82c35cc2d01f134cdf71206268592322de8ab65c3f18e0b30b1370f1364",
+        "struktur-dokumen": "08a4877bc7dabb63a1542d9a52a4de582828ac6cd4f2324d885ffde19d2d7680",
+        "judul-paragraf-daftar": "c2d879566ed226035133737d1fb10b6d256fe83deb28699a61bf4a83469573cd",
+        "tautan-dan-navigasi": "94a5a11bf3cc7e9c59132a7045bdb8b4f9cd134048d4d83680e3c64b51627285",
+        "gambar-dan-alt": "0cea66accfdf22785533ecfeee9f495eda43bdbfad728d8d6f692eb25400d9a6",
+        "struktur-semantik": "e24ebc9ecc936adeabf31b0e9db04e9195cd2f5961f6d0daae2288072d750654",
+        "tabel-data": "77b6aa9ed387a17b05dd4a139648583a2778f6cd35ed5f0a64a37b848afa6ed9",
+        "formulir-dan-label": "396f39503ddbcb5844afd994a519802b14fbda050038e3629014212e0ec3143a",
+        "bangun-halaman-profil": "7cc9c64009cdd9761c80a3291008909c6eea4f7f46cf90d68a280760aa8b2277",
+        "periksa-perbaiki-html": "137d8c3baec4795385cd02297949161ff4ccec9599e384558404e42db24e43e3",
+        "evaluasi-dan-langkah-lanjut": "8ccb6e4137f616afe4b9c22bc8d743239c5d6bf228d13856deb4df2206b4c5bc"
+    }
+}

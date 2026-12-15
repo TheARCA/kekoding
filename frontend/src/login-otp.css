@@ -1,0 +1,15 @@
+.auth-otp-intro{margin:.6rem 0 1.4rem;color:var(--home-muted);line-height:1.6;overflow-wrap:anywhere}
+.auth-otp-intro strong{color:var(--home-ink);font-weight:400}
+.auth-otp-destination{display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--home-line);background:var(--home-blue);margin:0 0 1.5rem;font-size:1.05rem;line-height:1.5}
+.auth-otp-destination>svg{font-size:1.4rem;flex-shrink:0}
+.auth-otp #login-otp{font-family:Consolas,'Courier New',monospace;font-size:1.5rem;letter-spacing:.35em;font-variant-numeric:tabular-nums}
+.auth-otp #login-otp::placeholder{opacity:.45}
+.auth-otp-expiry{font-variant-numeric:tabular-nums;margin:.5rem 0 1.2rem}
+.auth-otp-resend{margin-top:1.5rem;padding-top:1.25rem;border-top:1px dashed var(--home-dot)}
+.auth-otp-resend p{margin:0 0 .6rem;color:var(--home-muted);font-size:1rem}
+.auth-otp-resend button,.auth-otp-back{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:44px;padding:.45rem .75rem;font:inherit;background:var(--home-paper);color:var(--home-ink);border:1px solid var(--home-line);border-radius:4px;cursor:pointer}
+.auth-otp-resend button:disabled{opacity:.55;cursor:not-allowed}
+.auth-otp-back{border:0;padding-inline:0;margin-top:1rem;background:transparent}
+.auth-otp :is(.auth-otp-back,.auth-otp-resend button):hover:not(:disabled){background:var(--home-yellow)}
+.auth-otp :is(.auth-otp-back,.auth-otp-resend button):focus-visible{outline:2px solid var(--home-ink);outline-offset:3px}
+@media(max-width:400px){.auth-otp #login-otp{font-size:1.35rem;letter-spacing:.25em}.auth-otp-destination{gap:.7rem;padding:.8rem}}

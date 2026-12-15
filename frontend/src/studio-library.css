@@ -1,0 +1,11 @@
+.studio-plain-fieldset { min-width:0; padding:0; margin:0; border:0; }
+.studio-item-form { padding:1rem 0; border-bottom:1px dashed var(--home-line); }
+.studio-item-form:last-child { border-bottom:0; }
+.studio-check { display:flex; align-items:center; gap:.6rem; margin:.65rem 0; }
+.studio-check input { width:1.2rem; height:1.2rem; flex:0 0 auto; accent-color:var(--home-ink); }
+.studio-permission-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:.6rem; margin:1rem 0; }
+.studio-checklist { max-height:20rem; overflow:auto; border:1px solid var(--home-line); border-radius:3px; padding:.75rem; }
+.studio-panel .studio-item-form textarea { font-family:ui-monospace,Consolas,monospace; font-size:.85rem; }
+.studio-panel fieldset:disabled { opacity:.7; }
+.studio-shell .studio-sidebar nav { max-height:calc(100dvh - var(--header-height,5rem) - 12rem); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; }
+@media(max-width:760px) { .studio-shell .studio-sidebar nav { flex-wrap:nowrap; max-height:none; overflow-x:auto; overflow-y:hidden; } .studio-shell .studio-sidebar nav a { flex:0 0 auto; white-space:nowrap; } }

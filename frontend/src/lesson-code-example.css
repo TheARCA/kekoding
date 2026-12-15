@@ -1,0 +1,18 @@
+.lesson-code-example { position: relative; min-width: 0; margin: .8rem 0 1.1rem; border: 1px solid var(--code-line); border-radius: 4px; background: var(--code-paper); color: var(--code-ink); }
+.lesson-code-example pre { margin: 0; padding: .9rem 3rem .9rem 1rem; background: var(--code-paper); color: var(--code-ink); white-space: pre-wrap; overflow-wrap: anywhere; font: .8rem/1.8 ui-monospace,Consolas,monospace; }
+.lesson-code-example pre code { padding: 0; border: 0; border-radius: 0; background: transparent; color: inherit; font: inherit; }
+.lesson-code-example > button { position: absolute; top: .35rem; right: .35rem; display: grid; place-items: center; width: 2rem; height: 2rem; min-height: 2rem; padding: .4rem; border: 1px solid transparent; border-radius: 3px; background: transparent; color: var(--code-muted); cursor: pointer; font-size: .85rem; }
+.lesson-code-example > button:hover { background: var(--code-raised); border-color: var(--code-line); color: var(--code-ink); }
+.lesson-code-example > button:focus-visible,.lesson-code-example > pre:focus-visible { outline: 2px solid var(--code-caret); outline-offset: 2px; }
+.code-example-tooltip { position: absolute; z-index: 5; right: .35rem; bottom: calc(100% + .2rem); display: none; width: max-content; max-width: calc(100% - .7rem); padding: .3rem .65rem; border: 1px solid #343e55; border-radius: 3px; background: #fffef8; color: #151b2c; font: 1rem/1.25 var(--home-display); text-align: center; pointer-events: none; }
+.code-example-tooltip::after { content: ''; position: absolute; right: .65rem; top: 100%; width: .55rem; height: .55rem; border-right: 1px solid #343e55; border-bottom: 1px solid #343e55; background: #fffef8; transform: translateY(-45%) rotate(45deg); }
+.lesson-code-example > button:hover + .code-example-tooltip,.lesson-code-example > button:focus-visible + .code-example-tooltip { display: block; }
+.lesson-code-example .code-token-tag { color: var(--code-tag); }
+.lesson-code-example .code-token-attribute { color: var(--code-attribute); }
+.lesson-code-example .code-token-string { color: var(--code-string); }
+.lesson-code-example .code-token-keyword { color: var(--code-keyword); }
+.lesson-code-example .code-token-comment { color: var(--code-muted); font-style: italic; }
+.lesson-code-example .code-token-number { color: var(--code-number); }
+.lesson-code-example .code-token-bracket { color: var(--code-bracket); }
+.lesson-code-example .code-token-property { color: var(--code-property); }
+.code-example-copy-error { display: block; padding: 0 1rem .7rem; color: var(--code-ink); font: 1rem/1.4 var(--home-display); }

@@ -1,0 +1,54 @@
+.topbar-actions > .profile-nav-link { display: inline-grid; place-items: center; width: 2.75rem; min-height: 2.75rem; padding: .4rem; border: 1.5px solid var(--home-line, var(--border)); border-radius: 4px; background: var(--home-paper, var(--surface)); color: var(--home-ink, var(--text)); font-size: 1rem; text-decoration: none; box-sizing: border-box; }
+.home-header .topbar-actions > .profile-nav-link { display: inline-grid; width: 2.75rem; padding: .4rem; font-size: 1rem; }
+.topbar-actions > .profile-nav-link[aria-current=page] { background: var(--home-yellow, var(--surface-strong)); box-shadow: 2px 2px 0 var(--home-shadow); }
+@media (max-width: 380px) {
+  .home-header:not(.guest-header) .brand { font-size: 1.4rem; }
+  .home-header:not(.guest-header) .home-brand-mark { width: 1.7rem; height: 1.7rem; }
+  .home-header:not(.guest-header) .topbar-actions { gap: .3rem; }
+  .home-header .topbar-actions > .profile-nav-link { width: 2.3rem; }
+}
+.home-header.guest-header { border-bottom: 1px solid var(--home-line); box-shadow: 0 2px 0 rgb(0 0 0 / .025); }
+.home-header.guest-header .topbar-inner { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); min-height: 5rem; gap: .75rem 2rem; padding-block: .7rem; }
+.home-header.guest-header .brand { font-size: 1.85rem; font-synthesis: none; }
+.home-header.guest-header nav { display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; grid-column: auto; grid-row: auto; width: auto; gap: 1.9rem; margin: 0; }
+.home-header.guest-header nav a { position: relative; justify-content: center; min-height: 2.75rem; padding: .4rem .25rem; border: 0; border-radius: 3px; background: transparent; box-shadow: none; color: var(--home-muted); font: 400 1.25rem/1.2 var(--home-display); font-synthesis: none; text-decoration: none; white-space: nowrap; translate: none; }
+.home-header.guest-header nav a::after { content: ''; position: absolute; left: .25rem; right: .25rem; bottom: .2rem; height: 3px; border-radius: 2px 0 2px 0; background: #e8bf3d; transform: scaleX(0); transform-origin: left; pointer-events: none; }
+.home-header.guest-header nav a:is([aria-current='page'], [aria-current='location']) { color: var(--home-ink); font-weight: 400; text-decoration: none; }
+.home-header.guest-header nav a:is([aria-current='page'], [aria-current='location'])::after { transform: scaleX(1); }
+.home-header.guest-header nav a:is(:hover, :focus-visible) { color: var(--home-ink); text-decoration: none; background: transparent; box-shadow: none; translate: none; }
+.home-header.guest-header nav a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
+.home-header.guest-header .topbar-actions { grid-column: auto; grid-row: auto; gap: .8rem; }
+.home-header.guest-header .topbar-actions > .theme-toggle { width: 2.5rem; min-height: 2.5rem; padding: .4rem; border: 0; border-radius: 50%; background: transparent; color: var(--home-ink); box-shadow: none; translate: none; }
+.home-header.guest-header .topbar-actions > .theme-toggle:hover { background: var(--home-background); box-shadow: none; translate: none; }
+.home-header.guest-header .account-link { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 2.75rem; padding: .45rem .85rem; border: 1.5px solid var(--home-line); border-radius: 4px; background: var(--home-yellow); box-shadow: 2px 2px 0 var(--home-shadow); font-size: 1.2rem; }
+.home-header.guest-header .account-link > svg { font-size: .75rem; }
+.home-header.guest-header .guest-menu-toggle { display: none; }
+@media (max-width: 1200px) and (min-width: 1101px) { .home-header.guest-header .topbar-inner { column-gap: 1.25rem; } .home-header.guest-header nav { gap: 1.25rem; } }
+@media (max-width: 1100px) {
+  .home-header.guest-header .shell { padding-inline: 1rem; }
+  .home-header.guest-header .topbar-inner { grid-template-columns: minmax(0, 1fr) auto; min-height: 4.5rem; gap: 0 .75rem; padding-block: .7rem; }
+  .home-header.guest-header .brand { font-size: 1.6rem; gap: .4rem; }
+  .home-header.guest-header .home-brand-mark { width: 1.85rem; height: 1.85rem; }
+  .home-header.guest-header .topbar-actions { grid-column: 2; grid-row: 1; gap: .45rem; }
+  .home-header.guest-header .account-link { min-height: 2.6rem; padding-inline: .65rem; font-size: 1.1rem; }
+  .home-header.guest-header .account-link > svg { display: none; }
+  .home-header.guest-header .topbar-actions > .theme-toggle { width: 2.35rem; min-height: 2.6rem; }
+  .home-header.guest-header .guest-menu-toggle { display: inline-grid; place-items: center; width: 2.35rem; min-height: 2.6rem; padding: .4rem; border: 0; border-radius: 3px; background: transparent; box-shadow: none; color: var(--home-ink); font-size: 1rem; translate: none; }
+  .home-header.guest-header .guest-menu-toggle:hover { background: var(--home-background); }
+  .home-header.guest-header nav { display: none; grid-column: 1 / -1; grid-row: 2; align-items: stretch; justify-content: stretch; width: 100%; gap: .15rem; margin: .75rem 0 .05rem; padding-top: .5rem; border-top: 1px solid var(--home-dot); }
+  .home-header.guest-header nav[data-open='true'] { display: flex; flex-direction: column; }
+  .home-header.guest-header nav a { justify-content: flex-start; padding: .7rem .85rem; font-size: 1.2rem; }
+  .home-header.guest-header nav a::after { top: .65rem; bottom: .65rem; left: 0; right: auto; width: 3px; height: auto; transform: scaleY(0); }
+  .home-header.guest-header nav a:is([aria-current='page'], [aria-current='location'], :focus-visible)::after { transform: scaleY(1); }
+  .home-header.guest-header nav a:is([aria-current='page'], [aria-current='location']) { background: var(--home-background); }
+}
+@media (max-width: 380px) {
+  .home-header.guest-header .shell { padding-inline: .75rem; }
+  .home-header.guest-header .topbar-inner { column-gap: .35rem; }
+  .home-header.guest-header .brand { font-size: 1.3rem; gap: .35rem; }
+  .home-header.guest-header .home-brand-mark { width: 1.65rem; height: 1.65rem; }
+  .home-header.guest-header .topbar-actions { gap: .25rem; }
+  .home-header.guest-header .account-link { padding-inline: .5rem; font-size: 1.05rem; }
+  .home-header.guest-header .topbar-actions > .theme-toggle, .home-header.guest-header .guest-menu-toggle { width: 2.15rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .home-header.guest-header nav a::after { transition: transform 160ms ease; } .home-header.guest-header .account-link > svg { transition: translate 160ms ease; } @media (hover: hover) { .home-header.guest-header .account-link:hover > svg { translate: 2px 0; } } }

@@ -1,0 +1,4 @@
+.learning-code-editor, .learning-workbench, .lesson-code-example {
+  --code-paper: #151b2c; --code-raised: #1e273c; --code-ink: #e5eafa; --code-muted: #aab7d0; --code-active: #202a43; --code-selection: #3d4770; --code-match: #44516d; --code-caret: #ffdc54; --code-line: #343e55;
+  --code-tag: #f692aa; --code-attribute: #ffd581; --code-string: #b5dda4; --code-keyword: #c5a7ff; --code-number: #eebc88; --code-bracket: #9fb5da; --code-property: #9bd5f5; --code-font-size: 15px;
+}

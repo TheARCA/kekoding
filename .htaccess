@@ -1,0 +1,9 @@
+<FilesMatch "(?i)^\.(env(?:\..*)?|git(?:ignore|attributes)?)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:\.git|\.phase1-setup)(?:/|$) - [F,L,NC]
+    RewriteRule ^backend(?:$|/(?!public(?:/|$))) - [F,L,NC]
+</IfModule>
